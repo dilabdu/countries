@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./about.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="overlay hidden" id="overlay">
+      <span class="loader"></span>
+    </div>
+    <nav class="navbar">
+      <div class="container nav_content">
+        <a class="nav_title">Where in the world?</a>
+        <div class="btn_container">
+          <button class="btn dark_btn">
+            <i class="far fa-moon"></i> Dark Mode
+          </button>
+          <button class="btn hidden light_btn">
+            <i class="fas fa-sun"></i>Light Mode
+          </button>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <a class="arrow-left" href="./index.html"
+        ><i class="fa-solid fa-arrow-left"></i>back</a
+      >
+      <div class="section">
+        <div class="card">
+          <div class="country_img">
+            <img id="country_image" class="country_image" src="" alt="" />
+          </div>
+          <div class="country_description">
+            <h2 class="country_name"></h2>
+            <div class="about_country">
+              <div class="country_title">
+                <p class="country_native">
+                  Native Name:
+                  <span class="country_span"></span>
+                </p>
+                <p class="country_population">
+                  Population: <span class="population_span"></span>
+                </p>
+                <p class="country_region">
+                  Region:
+                  <span class="region_span"></span>
+                </p>
+                <p class="country_sub__region">
+                  Sub Region:
+                  <span class="sub_region__span"></span>
+                </p>
+                <p class="country_capital">
+                  Capital:
+                  <span class="capital_span"></span>
+                </p>
+              </div>
+              <div class="country_level">
+                <p class="country_domain">
+                  Top Level Domain:
+                  <span class="domain_span"></span>
+                </p>
+                <p class="country_currencies">
+                  Currencies:
+                  <span class="currencies_span"></span>
+                </p>
+                <p class="country_language">
+                  Languages:
+                  <span class="language_span"> </span>
+                </p>
+              </div>
+            </div>
+            <p class="country_borders">Border Countries:</p>
+            <ul class="border_list">
+              <li class="list_item"></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="./about.js"></script>
+  </body>
+</html>

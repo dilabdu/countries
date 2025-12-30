@@ -1,0 +1,383 @@
+@import "./fonts/fonts.css";
+
+:root {
+  --body-bg: #fafafa;
+  --color: #111517;
+  --box-shadow: 0px 0px 7px 2px #00000008;
+  --border-bg: #ffffff;
+}
+
+body.dark_theme {
+  --body-bg: #202c36;
+  --color: #ffffff;
+  --item--bg: #2b3844;
+  --box--shadow: 0px 0px 7px 2px #00000008;
+  --box-search: 0px 2px 9px 0px #0000000e;
+  --border-bg: #2b3844;
+}
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  height: 100%;
+  font-size: 62.5%;
+}
+body {
+  font-family: "Nunito Sans", sans-serif;
+  background-color: var(--body-bg);
+  color: var(--color);
+  font-weight: 600;
+  height: 100%;
+}
+
+main {
+  flex-grow: 1;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+ul,
+ol {
+  list-style: none;
+}
+img {
+  object-fit: cover;
+}
+input {
+  font-family: inherit;
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2.4rem 8rem;
+}
+
+.overlay {
+  top: 0;
+  left: 0;
+  width: 100%;
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(3px);
+  display: grid;
+  place-items: center;
+}
+.loader {
+  font-size: 10px;
+  width: 1em;
+  height: 1em;
+  border-radius: 50%;
+  position: relative;
+  text-indent: -9999em;
+  animation: mulShdSpin 1.1s infinite ease;
+  transform: translateZ(0);
+  display: inline-block;
+}
+@keyframes mulShdSpin {
+  0%,
+  100% {
+    box-shadow: 0em -2.6em 0em 0em #ffffff,
+      1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2),
+      2.5em 0em 0 0em rgba(255, 255, 255, 0.2),
+      1.75em 1.75em 0 0em rgba(255, 255, 255, 0.2),
+      0em 2.5em 0 0em rgba(255, 255, 255, 0.2),
+      -1.8em 1.8em 0 0em rgba(255, 255, 255, 0.2),
+      -2.6em 0em 0 0em rgba(255, 255, 255, 0.5),
+      -1.8em -1.8em 0 0em rgba(255, 255, 255, 0.7);
+  }
+  12.5% {
+    box-shadow: 0em -2.6em 0em 0em rgba(255, 255, 255, 0.7),
+      1.8em -1.8em 0 0em #ffffff, 2.5em 0em 0 0em rgba(255, 255, 255, 0.2),
+      1.75em 1.75em 0 0em rgba(255, 255, 255, 0.2),
+      0em 2.5em 0 0em rgba(255, 255, 255, 0.2),
+      -1.8em 1.8em 0 0em rgba(255, 255, 255, 0.2),
+      -2.6em 0em 0 0em rgba(255, 255, 255, 0.2),
+      -1.8em -1.8em 0 0em rgba(255, 255, 255, 0.5);
+  }
+  25% {
+    box-shadow: 0em -2.6em 0em 0em rgba(255, 255, 255, 0.5),
+      1.8em -1.8em 0 0em rgba(255, 255, 255, 0.7), 2.5em 0em 0 0em #ffffff,
+      1.75em 1.75em 0 0em rgba(255, 255, 255, 0.2),
+      0em 2.5em 0 0em rgba(255, 255, 255, 0.2),
+      -1.8em 1.8em 0 0em rgba(255, 255, 255, 0.2),
+      -2.6em 0em 0 0em rgba(255, 255, 255, 0.2),
+      -1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2);
+  }
+  37.5% {
+    box-shadow: 0em -2.6em 0em 0em rgba(255, 255, 255, 0.2),
+      1.8em -1.8em 0 0em rgba(255, 255, 255, 0.5),
+      2.5em 0em 0 0em rgba(255, 255, 255, 0.7), 1.75em 1.75em 0 0em #ffffff,
+      0em 2.5em 0 0em rgba(255, 255, 255, 0.2),
+      -1.8em 1.8em 0 0em rgba(255, 255, 255, 0.2),
+      -2.6em 0em 0 0em rgba(255, 255, 255, 0.2),
+      -1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2);
+  }
+  50% {
+    box-shadow: 0em -2.6em 0em 0em rgba(255, 255, 255, 0.2),
+      1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2),
+      2.5em 0em 0 0em rgba(255, 255, 255, 0.5),
+      1.75em 1.75em 0 0em rgba(255, 255, 255, 0.7), 0em 2.5em 0 0em #ffffff,
+      -1.8em 1.8em 0 0em rgba(255, 255, 255, 0.2),
+      -2.6em 0em 0 0em rgba(255, 255, 255, 0.2),
+      -1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2);
+  }
+  62.5% {
+    box-shadow: 0em -2.6em 0em 0em rgba(255, 255, 255, 0.2),
+      1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2),
+      2.5em 0em 0 0em rgba(255, 255, 255, 0.2),
+      1.75em 1.75em 0 0em rgba(255, 255, 255, 0.5),
+      0em 2.5em 0 0em rgba(255, 255, 255, 0.7), -1.8em 1.8em 0 0em #ffffff,
+      -2.6em 0em 0 0em rgba(255, 255, 255, 0.2),
+      -1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2);
+  }
+  75% {
+    box-shadow: 0em -2.6em 0em 0em rgba(255, 255, 255, 0.2),
+      1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2),
+      2.5em 0em 0 0em rgba(255, 255, 255, 0.2),
+      1.75em 1.75em 0 0em rgba(255, 255, 255, 0.2),
+      0em 2.5em 0 0em rgba(255, 255, 255, 0.5),
+      -1.8em 1.8em 0 0em rgba(255, 255, 255, 0.7), -2.6em 0em 0 0em #ffffff,
+      -1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2);
+  }
+  87.5% {
+    box-shadow: 0em -2.6em 0em 0em rgba(255, 255, 255, 0.2),
+      1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2),
+      2.5em 0em 0 0em rgba(255, 255, 255, 0.2),
+      1.75em 1.75em 0 0em rgba(255, 255, 255, 0.2),
+      0em 2.5em 0 0em rgba(255, 255, 255, 0.2),
+      -1.8em 1.8em 0 0em rgba(255, 255, 255, 0.5),
+      -2.6em 0em 0 0em rgba(255, 255, 255, 0.7), -1.8em -1.8em 0 0em #ffffff;
+  }
+}
+.navbar {
+  width: 100%;
+  height: 80px;
+  box-shadow: 0px 2px 4px 0px #0000000e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--item--bg);
+}
+.nav_content {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav_title {
+  font-weight: 800;
+  font-size: 2.4rem;
+}
+
+.btn {
+  border: none;
+  background: none;
+  display: flex;
+  flex-direction: row;
+  gap: 0.8rem;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+.light_btn {
+  color: var(--color);
+}
+
+.hidden {
+  display: none;
+}
+
+.search_container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1280px;
+  margin-top: 9.6rem;
+  margin-bottom: 4.8rem;
+}
+.search {
+  height: 56px;
+  width: 480px;
+  box-shadow: 0px 2px 9px 0px #0000000e;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  padding: 0 2.4rem;
+  color: var(--color);
+  background-color: var(--item--bg);
+  border: none;
+}
+
+.search input {
+  font-weight: 400;
+  font-size: 1.4rem;
+  color: #848484;
+  line-height: 1.43;
+}
+
+.filter {
+  width: 200px;
+  height: 56px;
+  border-radius: 5px;
+  border: none;
+  box-shadow: 0px 2px 9px 0px #0000000e;
+  color: var(--color);
+  background-color: var(--item--bg);
+}
+
+.lists {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(264px, 1fr));
+}
+
+.list_img {
+  margin-bottom: 2.4rem;
+}
+.name {
+  font-weight: 800;
+  font-size: 1.8rem;
+  line-height: 1.33;
+  margin-bottom: 1.6rem;
+}
+.population_item,
+.region_item,
+.capital_item {
+  font-size: 1.4rem;
+  color: var(--color);
+  line-height: 1.14;
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+}
+
+.population_amount,
+.region_amount,
+.capital_amount {
+  font-weight: 300;
+}
+
+.list_item__description {
+  padding-left: 2.4rem;
+}
+.list_item {
+  list-style: none;
+  width: 264px;
+  height: 336px;
+  background-color: var(--item--bg);
+  box-shadow: var(--box--shadow);
+  box-shadow: 0px 0px 7px 2px #00000008;
+  border-radius: 5px;
+  margin-bottom: 7.5rem;
+}
+
+/* country */
+
+.arrow-left {
+  margin: 40px;
+  padding: 15px;
+  color: var(--color);
+  font-weight: 300;
+  font-size: 1.6rem;
+  line-height: 1.25;
+  background-color: var(--border-bg);
+  /* width: 136px;
+    height: 40px; */
+}
+
+.arrow-left:hover {
+  box-shadow: 0px 0px 7px 0px #0000004b;
+
+  border: 3px solid blue;
+}
+.fa-arrow-left {
+  margin-right: 10px;
+}
+
+.section {
+  margin: 8rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 12rem;
+}
+
+.country_image {
+  width: 100%;
+  max-width: 560px;
+  height: 401px;
+}
+.country_name {
+  font-weight: 800;
+  font-size: 3.2rem;
+  margin-bottom: 2.3rem;
+}
+
+.about_country {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 14.1rem;
+  padding-bottom: 6.8rem;
+}
+
+.country_native,
+.country_population,
+.country_region,
+.country_sub__region,
+.country_capital,
+.country_domain,
+.country_currencies,
+.country_language {
+  font-weight: 600;
+  font-size: 1.6rem;
+  line-height: 2;
+  color: var(--color);
+}
+.country_span,
+.population_span,
+.region_span,
+.sub_region__span,
+.capital_span,
+.domain_span,
+.currencies_span,
+.language_span {
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 2;
+  color: var(--color);
+}
+
+.country_borders {
+  font-weight: 600;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  color: var(--color);
+}
+.border_list {
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  color: var(--color);
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+}
+.border_item {
+  border: 1px solid var(--color);
+  padding: 0.5rem 1rem;
+  gap: 1rem;
+}

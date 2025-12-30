@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Countries</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="overlay hidden" id="overlay">
+      <span class="loader"></span>
+    </div>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container nav_content">
+        <a class="nav_title">Where in the world?</a>
+        <div class="btn_container">
+          <button class="btn dark_btn">
+            <i class="far fa-moon"></i> Dark Mode
+          </button>
+          <button class="btn hidden light_btn">
+            <i class="fas fa-sun"></i>Light Mode
+          </button>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <div class="container">
+        <div class="search_container">
+          <input
+            id="global_search"
+            class="search"
+            type="search"
+            placeholder="Search for a country"
+          />
+          <select name="" class="filter" id="">
+            <option value="0">Filter by Region</option>
+            <option value="1">Africa</option>
+            <option value="2">America</option>
+            <option value="3">Asia</option>
+            <option value="4">Europe</option>
+            <option value="5">Oceania</option>
+          </select>
+        </div>
+        <ul class="lists">
+          <template>
+            <li class="list_item">
+              <a class="list_link" href="">
+                <img class="list_img" src="" alt="" width="267" height="160" />
+                <div class="list_item__description">
+                  <h4 class="name">Name</h4>
+                  <p class="population">
+                    <span class="population_item">Population:</span>
+                    <span class="population_amount"></span>
+                  </p>
+                  <p class="region">
+                    <span class="region_item">Region:</span>
+                    <span class="region_amount"></span>
+                  </p>
+                  <p class="capital">
+                    <span class="capital_item">Capital:</span>
+                    <span class="capital_amount"></span>
+                  </p>
+                </div>
+              </a>
+            </li>
+          </template>
+        </ul>
+      </div>
+    </main>
+    <script type="module" src="./app.js"></script>
+   
+  </body>
+</html>
